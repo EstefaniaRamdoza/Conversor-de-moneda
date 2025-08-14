@@ -1,0 +1,16 @@
+.idea/
+*.iml
+target/
+out/
+bin/
+build/
+.gradle/
+*.log
+logs/
+.DS_Store
+.env
+
+# --- Ignorar binarios locales de JavaFX y metadatos de Windows ---
+lib/
+*:[Zz]one.Identifier*
+lib/
